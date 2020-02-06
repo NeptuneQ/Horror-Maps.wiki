@@ -1,1 +1,2 @@
-Welcome to the Horror-Maps wiki!
+# Introduction
+This is a game mode made specifically for horror maps
