@@ -41,7 +41,7 @@ Called when lua_run runs code, returns true to block, returns string override
 
 ```lua
 hook.Add('OnMapRunLua','name',function(ac,ca,co)
-    if string.find(co,'PlayerCanPickupWeapon') then
+    if isstring(co) and string.find(co,'PlayerCanPickupWeapon') then
         return true
     end
 end)
