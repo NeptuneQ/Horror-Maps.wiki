@@ -1,7 +1,7 @@
 # Introduction
 This is a game mode made specifically for horror maps
 
-# Gamemode includes:
+# Gamemode includes
 * Brand new HUD
 * Limited sprint
 * New menu system
